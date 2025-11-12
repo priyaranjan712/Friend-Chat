@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #ffe4ec, #fff0f5);
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255, 182, 193, 0.5);
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  font-size: 32px;
+  color: #d63384;
+}
+
+.chat-box {
+  flex-grow: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.message {
+  padding: 12px 18px;
+  margin: 10px 0;
+  border-radius: 20px;
+  max-width: 70%;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.received {
+  background-color: #ffd6e8;
+  align-self: flex-start;
+}
+
+.sent {
+  background-color: #d63384;
+  color: white;
+  align-self: flex-end;
+}
+
+.input-area {
+  display: flex;
+  padding: 10px;
+  background-color: #ffe4ec;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  margin-right: 10px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 50%;
+  background-color: #d63384;
+  color: white;
+  cursor: pointer;
+}
+
+.timestamp {
+  font-size: 0.75rem;
+  color: #555;
+  margin-top: 4px;
+  text-align: right;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  color: #777;
+  margin-top: 4px;
+}
+
+.status {
+  margin-left: 10px;
+}
+
+.status.sent {
+  color: rgb(8, 232, 16);
+}
+
+.status.delivered {
+  color: rgb(33, 218, 12);
+}
+
+.status.seen {
+  color: #1e90ff; /* WhatsApp blue */
+}
